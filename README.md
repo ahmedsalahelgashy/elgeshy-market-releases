@@ -1,2 +1,1 @@
-# elgeshy-market-releases
-Elgeshy Market APK downloads
+تنزيلات تطبيق الجيشى ماركت (APK فقط).
